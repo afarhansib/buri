@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Buri",
+    "description": "Bridge for Your BDS and Website!",
+    "uuid": "2957cd7f-63d8-4706-9165-b77f183e498c",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      110
+    ]
+  },
+  "modules": [
+    {
+      "description": "My Resource Pack",
+      "type": "resources",
+      "uuid": "f1317424-ae54-4c6c-8229-4da8c193354e",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "82a50499-b3d8-47ec-ac19-2908a7d34331",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "mctoolsweb": [
+        "0.14.4"
+      ]
+    }
+  }
+}
