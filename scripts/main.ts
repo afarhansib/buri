@@ -1,11 +1,9 @@
-import { world, system } from "@minecraft/server";
+import { system } from "@minecraft/server";
+import { registerEvents } from "./events";
+import { startHeartbeat } from "./heartbeat";
 
-function mainTick() {
-  if (system.currentTick % 100 === 0) {
-    world.sendMessage("Hello starter! Tick: " + system.currentTick);
-  }
-
-  system.run(mainTick);
-}
-
-system.run(mainTick);
+system.run(() => {
+  registerEvents();
+  startHeartbeat();
+  console.log("Buri loaded.");
+});
